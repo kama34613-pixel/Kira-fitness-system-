@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Members List</title>
+        <link rel="stylesheet" type="text/css" href="member.css">
+
+    </head>
+    <body>
+
+    <h2>Members List</h2>
+
+    <label for="searchBar">Search Member:</label>
+        <input type="text" id="searchBar" placeholder="Search member name..." onkeyup="searchMember()"><br><br>
+
+    <table class="member-table">
+
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>J0in Date</th>
+                <th>Program</th>
+                <th>Fee</th>
+                <th>Last Payment</th>
+                <th>Status</th>
+                <th>Action</th>
+                <th>Payment</th>
+            </tr>
+        </thead>
+
+        <tbody id="memberTable"></tbody>
+    </table>
+
+    <br>
+
+    <a href="index.html">Add New Member</a>
+
+    <script src="members.js"></script>
+    </body>
+</html>

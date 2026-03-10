@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Kira Fitness - Membership Managment System</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+
+    </head>
+    <body>
+
+        <div class="form-container">
+
+        <h1>Kira Fitness- Membership Managment System</h1>
+
+        <!--input form-->
+
+       <form id="memberForm">
+
+       <label for="name">Name:</label>
+       <input type="text" placeholder="Enter member name" id="name" name="name"><br><br>
+       <label for="phone">Phone:</label>
+       <input type="tel" placeholder="Enter phone number" id="phone" name="phone"><br><br>
+        <label for="joindate">Join Date:</label>
+        <input type="date" id="joindate" name="joindate"><br>
+
+        <h3>Training Program</h3>
+
+        <label><input type="checkbox" value="aerobics" class="program">Aerobics</label><br>
+        <label><input type="checkbox" value="bodybuilding" class="program">Bodybuilding</label><br>
+        <label><input type="checkbox" value="taekwondo" class="program">Taekwondo</label><br>
+        <label><input type="checkbox" value="personal" class="program">Personal</label><br><br>
+
+       <label for="monthlyfee"> Monthly Fee:</label><br>
+        <input type="number" id="fee" placeholder="ETB"> <br><br>
+
+        <label for="lastpayment">Last Payment Date:</label><br>
+        <input type="date" id="lastpayment"><br><br>
+
+        <h3>Payment Status:</h3>
+        <label><input type="radio" name="payment" value="paid">Paid</label>
+        <label><input type="radio" name="payment" value="unpaid">Unpaid</label><hr>
+
+        <button type="submit" id="addMemberBtn">Add Member</button><br>
+        <input type="reset" class="reset" id="reset"><hr>
+
+        <!--table to display members-->
+
+        </form>
+
+        <br>
+
+        <a href="members.html">View Members List</a>
+
+    <script src="script.js"></script>
+    </body>
+    
+</html>
